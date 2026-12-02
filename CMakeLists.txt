@@ -1,0 +1,1 @@
+# TO-DO: uzupełnić i zweryfikować
