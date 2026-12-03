@@ -1,0 +1,24 @@
+# Wygenerowane przez AI, weryfikowane ręcznie.
+name: ci.yml
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+
+    steps:
+      - name: Pobierz kod
+        uses: actions/checkout@v4
+
+      - name: Skonfiguruj CMake
+        run: cmake -B build
+
+      - name: Zbuduj projekt i testy
+        run: cmake --build build --config Debug --parallel
+
+      - name: Uruchom testy jednostkowe
+        run: ctest --test-dir build -C Debug --output-on-failure
