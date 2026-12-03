@@ -11,5 +11,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Pierwsze pliki konfiguracyjne (CMakeLists)
 - Układ projektu, foldery i pliki bazowe
 - Uzupełniono README.md o pełną, wymaganą, dokumentacje wraz z podziałem na poszczególne częsci w docs/.
+- Pierwszy test sprawdzający poprawność działania testowania i ogólnie całego buildu.
 
 ## [0.1.0] - TBA
