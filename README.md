@@ -14,6 +14,12 @@ Oddzielnie zrealizowana dokumentacja, dla lepszej czytelności, dostępna jest r
 
 ## Budowanie, uruchamianie i testy
 
+### Wymagania i platforma docelowa
+* **Platforma docelowa:** Windows 10/11 (x64).
+* **Kompilator:** wspierający standard **C++20**. 
+* **Narzędzie budowania:** CMake w wersji **3.14** lub nowszej.
+* **Biblioteka testów:** Catch2 v3 (pobierana automatycznie przez CMake `FetchContent` podczas konfiguracji projektu).
+
 ### Konfiguracja i budowanie projektu
 ```bash
 cmake -B build -DCMAKE_BUILD_TYPE=Release
@@ -26,16 +32,11 @@ cmake --build build
 ```
 *(Na systemie Windows: `.\build\Release\budget_app.exe`)*
 
-### Uruchomienie testów jednostkowych (jedno polecenie)
+### Uruchomienie testów jednostkowych
 ```bash
 ctest --test-dir build --output-on-failure
 ```
 Testy uruchamiają się też automatycznie w GitHub Actions przy każdym pushu do gałęzi `main`.
-
-**Wymagania:**
-- Git,
-
-- CMake 3.24 lub nowszy (dołączony do Build Tools).
 
 
 ## Architektura i diagram klas
