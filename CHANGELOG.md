@@ -12,5 +12,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Układ projektu, foldery i pliki bazowe
 - Uzupełniono README.md o pełną, wymaganą, dokumentacje wraz z podziałem na poszczególne częsci w docs/.
 - Pierwszy test sprawdzający poprawność działania testowania i ogólnie całego buildu.
+- Wsparcie kodowanie UTF-8 dla kompilatorów MSVC i GCC.
 
 ## [0.1.0] - TBA

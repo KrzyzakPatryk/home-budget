@@ -6,9 +6,22 @@ project(home-budget VERSION 0.0.1 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 
+
+# OBSŁUGA KODOWANIA UTF-8 <- GEMINI
+if(MSVC) # dla VS
+    add_compile_options(/utf-8)
+elseif(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang") # dla GCC!
+    add_compile_options(-finput-charset=UTF-8 -fexec-charset=UTF-8)
+endif()
+
 # POPRAWNE LINKOWANIE IMPLEMENTACJA -> HEADER
-add_library(budget_core INTERFACE) # poźniej dodać jak będę miał .cpp'ki z klasami
-target_include_directories(budget_core INTERFACE include) # headery do posklejania z implementacjami
+add_library(budget_core INTERFACE) # poźniej dodać jak będę miał .cpp'ki z klasami, static tu bedzie
+target_include_directories(budget_core INTERFACE include) # headery do posklejania z implementacjami, tu musi być potem PUBLIC aby linkujace obiekty wiedzialy skad brac header files
+# budget_core - ładuje tam surowy kod z src/ do biblioteki (STATIC)
+
+# daje info korzystajacym z tego targetu gdzie są header files (INTERFACE)
+# zarowno target i linkowany obiekt wiedza gdzie sa header files (PUBLIC)
+# target przy kompilacji swoich .cpp wie gdzie są header files ale już podlinkowane obiekty nie dostaną tego info (PRIVATE)
 
 # GŁÓWNA APKA
 add_executable(budget_app main.cpp)
@@ -31,3 +44,4 @@ target_link_libraries(budget_tests PRIVATE budget_core GTest::gtest_main)
 
 include(GoogleTest)
 gtest_discover_tests(budget_tests)
+
