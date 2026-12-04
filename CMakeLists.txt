@@ -15,8 +15,8 @@ elseif(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang") # dla GCC!
 endif()
 
 # POPRAWNE LINKOWANIE IMPLEMENTACJA -> HEADER
-add_library(budget_core INTERFACE) # poźniej dodać jak będę miał .cpp'ki z klasami, static tu bedzie
-target_include_directories(budget_core INTERFACE include) # headery do posklejania z implementacjami, tu musi być potem PUBLIC aby linkujace obiekty wiedzialy skad brac header files
+add_library(budget_core STATIC src/domain/BudgetManager.cpp src/domain/Transaction.cpp) # poźniej dodać jak będę miał .cpp'ki z klasami, static tu bedzie
+target_include_directories(budget_core PUBLIC include) # headery do posklejania z implementacjami, tu musi być potem PUBLIC aby linkujace obiekty wiedzialy skad brac header files
 # budget_core - ładuje tam surowy kod z src/ do biblioteki (STATIC)
 
 # daje info korzystajacym z tego targetu gdzie są header files (INTERFACE)
@@ -24,7 +24,7 @@ target_include_directories(budget_core INTERFACE include) # headery do posklejan
 # target przy kompilacji swoich .cpp wie gdzie są header files ale już podlinkowane obiekty nie dostaną tego info (PRIVATE)
 
 # GŁÓWNA APKA
-add_executable(budget_app main.cpp)
+add_executable(budget_app src/main.cpp)
 target_link_libraries(budget_app PRIVATE budget_core)
 
 # TESTY (generowane przez LLM w połączeniu z poradnikami na internecie)

@@ -95,8 +95,8 @@ classDiagram
     BudgetManager *-- Transaction : składa się z
     BudgetManager *-- CategoryLimit : przechowuje
     BudgetManager ..> ITransactionImporter : używa
-    ITransactionImporter <|.. StandardCsvImporter : implementuje
-    ITransactionImporter <|.. BankCsvImporter : implementuje
+    ITransactionImporter <| .. StandardCsvImporter : implementuje
+    ITransactionImporter <| .. BankCsvImporter : implementuje
     BudgetException <|-- ValidationException
     BudgetException <|-- FileFormatException
 ```
