@@ -39,7 +39,9 @@ FetchContent_MakeAvailable(googletest)
 
 # INIT TESTOW
 enable_testing()
-add_executable(budget_tests tests/test_sanity.cpp)
+add_executable(budget_tests tests/test_sanity.cpp tests/test_transaction.cpp
+        tests/test_money.cpp
+        tests/test_budgetmanager.cpp)
 target_link_libraries(budget_tests PRIVATE budget_core GTest::gtest_main)
 
 include(GoogleTest)

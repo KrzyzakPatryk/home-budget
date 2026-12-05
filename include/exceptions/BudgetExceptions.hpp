@@ -4,6 +4,7 @@
 
 #ifndef HOME_BUDGET_BUDGETEXCEPTIONS_HPP
 #define HOME_BUDGET_BUDGETEXCEPTIONS_HPP
+#include <stdexcept>
 
 class BudgetException : public std::runtime_error
 {

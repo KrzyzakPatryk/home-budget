@@ -28,7 +28,7 @@ public:
     // po podesłaniu szkieletu AI sugeruje stworzenie konstruktora przeniesienia - rzeczywiście Manager powinien startować od 0 a nie z wartościami
     explicit BudgetManager(std::vector<Transaction> transactions, std::vector<std::string> categories);
 
-    void addCategory(std::string category);
+    void addCategory(const std::string& category);
     const std::vector<std::string>& getCategories() const;
 
     void addTransaction(Money amount,
