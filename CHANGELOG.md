@@ -23,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 >- Pierwszy test sprawdzający poprawność działania testowania i ogólnie całego buildu.
 >- Wsparcie kodowanie UTF-8 dla kompilatorów MSVC i GCC.
 
-> **_Road to v0.1.0 (branch złączono dnia 09.12.2026):__**
+> **_Road to v0.1.0 (branch złączono dnia 09.12.2026):_**
 > ### Dodane
 > - Utworzono pliki do klas potrzebnych w release v0.1.0:
 >  - `BudgetExceptions.hpp`, obsługa błędów
