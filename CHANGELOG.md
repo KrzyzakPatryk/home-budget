@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
+
+
+
+## [0.1.0] - 09.12.2026
+
 > **_Basic setup (branch złączono dnia 04.12.2026):_**  
 > ### Dodane
 >- Pierwsze pliki konfiguracyjne (CMakeLists)
@@ -17,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 >- Pierwszy test sprawdzający poprawność działania testowania i ogólnie całego buildu.
 >- Wsparcie kodowanie UTF-8 dla kompilatorów MSVC i GCC.
 
-> **_Road to v.0.1.0 (podstawowe transakcje i ich śledzenie)_**:
+> **_Road to v0.1.0 (branch złączono dnia 09.12.2026):__**
 > ### Dodane
 > - Utworzono pliki do klas potrzebnych w release v0.1.0:
 >  - `BudgetExceptions.hpp`, obsługa błędów
@@ -32,6 +38,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > - Nowe testy weryfikujące poprawność działania sprawdzenia daty `tests_transcation.cpp`
 > ### Naprawiono
 > - Poprawiono walidację daty o nowe przypadki, lepsza weryfikacja (czy miesiac <=12, przestepne, dni zgadzaja sie z miesiacem)
-
-
-## [0.1.0] - TBA
